@@ -63,7 +63,7 @@ if uploaded_file is not None:
 st.divider()
 
 st.subheader("成績データ入力用のテンプレート")
-template = pd.DataFrame({"出席番号": [],"氏名": [],"国語": [],"数学": [],"英語": [],"理科": [],"社会": []})
+template = pd.read_csv("score_table_template.csv")
 csv_data = template.to_csv(index=False,encoding="utf-8-sig")
 st.download_button(label="成績表テンプレートをダウンロード",data=csv_data.encode("utf-8-sig"),file_name="score_table_template.csv",mime="text/csv")
 
