@@ -70,4 +70,4 @@ st.download_button(label="成績表テンプレートをダウンロード",data
 st.write("サンプルデータ")
 sample_data = pd.read_csv("sample_data_40.csv")
 csv_sample = sample_data.to_csv(index=False, encoding="utf-8-sig")
-st.download_button(label="サンプルデータをダウンロード",data=csv_sample,file_name="sample_data_40.csv",mime="text/csv")
+st.download_button(label="サンプルデータをダウンロード",data=csv_sample.encode("utf-8-sig"),file_name="sample_data_40.csv",mime="text/csv")
